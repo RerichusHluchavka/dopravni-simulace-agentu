@@ -1,0 +1,1852 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE population SYSTEM "http://www.matsim.org/files/dtd/population_v6.dtd">
+
+<population>
+
+
+
+<!-- ====================================================================== -->
+
+	<person id="agent_1">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">33249.40748581041</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">12</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_10">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">34935.75624649438</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">21</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_100">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:32:54" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_11">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">32081.610547857697</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">18</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_12">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">29686.672676835493</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">22</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_13">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">33141.20050307023</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">10</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_14">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">30607.43375210363</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">12</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_15">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">33449.329375465546</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">10</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_16">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">34598.412708681266</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">28</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_17">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">34559.886357416006</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">24</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_18">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">29846.213913919866</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">27</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_19">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">34649.37105530669</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">12</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_2">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">29591.490125577187</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">10</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_20">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">28825.540742153687</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">20</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_21">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">35511.881073839446</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">18</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_22">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:41:20" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_23">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:09:31" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_24">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:23:43" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_25">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:03:13" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_26">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:37:09" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_27">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:02:01" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_28">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:32:20" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_29">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:32:11" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_3">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">28926.19209277746</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">24</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_30">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:12:28" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_31">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:33:48" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_32">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:34:06" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_33">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:09:47" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_34">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:11:48" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_35">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:14:54" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_36">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:52:12" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_37">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:34:44" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_38">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:12:07" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_39">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:21:28" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_4">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">31527.80462746585</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">28</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_40">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:46:42" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_41">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:14:10" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_42">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:55:44" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_43">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:49:57" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_44">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:08:27" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_45">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:48:58" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_46">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:24:50" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_47">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:42:57" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_48">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:03:32" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_49">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:53:03" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_5">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">30005.20078569265</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">14</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_50">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:37:51" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_51">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:18:30" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_52">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:07:46" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_53">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:31:35" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_54">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:13:08" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_55">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:55:36" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_56">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:04:41" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_57">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:47:57" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_58">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:18:48" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_59">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:07:53" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_6">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">33949.80167224859</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">24</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_60">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:03:54" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_61">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:13:58" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_62">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:30:30" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_63">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:36:39" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_64">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:08:10" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_65">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:19:56" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_66">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:49:43" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_67">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:30:30" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_68">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:18:19" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_69">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:03:09" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_7">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">29177.987089480644</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">15</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_70">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:15:07" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_71">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:55:49" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_72">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:34:34" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_73">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:33:34" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_74">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:48:46" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_75">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:36:08" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_76">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:50:45" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_77">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:14:19" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_78">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:35:31" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_79">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:12:21" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_8">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">33219.99466455907</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">21</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_80">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:04:37" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_81">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:52:30" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_82">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:01:14" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_83">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:47:32" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_84">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:23:33" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_85">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:12:32" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_86">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:49:16" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_87">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:51:26" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_88">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:48:33" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_89">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:39:02" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_9">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">true</attribute>
+			<attribute name="latestDepartureTime" class="java.lang.Double">34327.52164134399</attribute>
+			<attribute name="minAvailableSpaces" class="java.lang.Integer">12</attribute>
+			<attribute name="subpopulation" class="java.lang.String">informed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="10:00:00" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_90">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:39:31" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_91">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:08:48" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_92">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:13:14" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_93">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:50:47" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_94">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:05:45" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_95">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:04:42" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_96">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="08:55:48" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_97">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:59:54" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_98">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:48:58" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+	<person id="agent_99">
+		<attributes>
+			<attribute name="isInformed" class="java.lang.String">false</attribute>
+			<attribute name="subpopulation" class="java.lang.String">uninformed</attribute>
+		</attributes>
+		<plan selected="yes">
+			<activity type="home" link="1-2" end_time="09:46:43" >
+			</activity>
+			<leg mode="car">
+			</leg>
+			<activity type="parking" link="3-4" >
+			</activity>
+		</plan>
+
+	</person>
+
+<!-- ====================================================================== -->
+
+</population>

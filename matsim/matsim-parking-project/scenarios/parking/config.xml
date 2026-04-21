@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE config SYSTEM "http://www.matsim.org/files/dtd/config_v2.dtd">
+<config>
+    <module name="network">
+        <param name="inputNetworkFile" value="network.xml"/>
+    </module>
+    <module name="qsim">
+        <param name="startTime" value="08:00:00"/>
+    </module>
+    <module name="plans">
+        <param name="inputPlansFile" value="plans-test.xml"/>
+    </module>
+
+
+    <module name="controller">
+        <param name="lastIteration" value="200"/>
+        <param name="outputDirectory" value="output-test"/>
+        <param name="overwriteFiles" value="deleteDirectoryIfExists"/>
+
+        <param name="dumpDataAtEnd" value="true" />
+        <param name="writePlansInterval" value="1"/>
+        <param name="writeEventsInterval" value="1"/>
+    </module>
+
+    <module name="scoring">
+        <param name="learningRate" value="1.0"/>
+        <param name="brainExpBeta" value="2.0"/>
+
+        <param name="performing" value="+0"/>
+
+        <parameterset type="activityParams">
+            <param name="activityType" value="home"/>
+            <param name="typicalDuration" value="12:00:00"/>
+        </parameterset>
+
+        <parameterset type="activityParams">
+            <param name="activityType" value="parking"/>
+            <param name="typicalDuration" value="08:00:00"/>
+        </parameterset>
+
+        <parameterset type="modeParams">
+            <param name="mode" value="car"/>
+            <param name="marginalUtilityOfTraveling_util_hr" value="-0.0"/>
+        </parameterset>
+    </module>
+
+    <module name="replanning">
+        <param name="fractionOfIterationsToDisableInnovation" value="0.8"/>
+
+        <parameterset type="strategysettings">
+            <param name="subpopulation" value="uninformed"/>
+            <param name="strategyName" value="BestScore"/>
+            <param name="weight" value="0.9"/>
+        </parameterset>
+        <parameterset type="strategysettings">
+            <param name="subpopulation" value="uninformed"/>
+            <param name="strategyName" value="TimeAllocationMutator"/>
+            <param name="weight" value="0.1"/>
+        </parameterset>
+
+
+        <parameterset type="strategysettings">
+            <param name="subpopulation" value="informed"/>
+            <param name="strategyName" value="SelectExpBeta"/>
+            <param name="weight" value="1"/>
+        </parameterset>
+    </module>
+
+    <module name="timeAllocationMutator">
+        <param name="mutationRange" value="900.0"/>
+        <param name="latestActivityEndTime" value="36000.0"/>
+    </module>
+</config>

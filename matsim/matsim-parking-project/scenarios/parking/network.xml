@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE network SYSTEM "http://www.matsim.org/files/dtd/network_v2.dtd">
+<network>
+    <nodes>
+        <node id="1" x="0.0" y="0.0" />
+        <node id="2" x="1000.0" y="0.0" />
+        <node id="3" x="2000.0" y="0.0" />
+        <node id="4" x="3000.0" y="0.0" />
+    </nodes>
+
+    <links capperiod="01:00:00" effectivecellsize="7.5" effectivelanewidth="3.75">
+        <link id="1-2" from="1" to="2" length="1000.0" capacity="2000.0" freespeed="13.88" permlanes="1.0" modes="car" />
+        <link id="2-3" from="2" to="3" length="1000.0" capacity="2000.0" freespeed="22.22" permlanes="1.0" modes="car" />
+        <link id="3-4" from="3" to="4" length="1000.0" capacity="2000.0" freespeed="13.88" permlanes="1.0" modes="car" />
+
+        <link id="4-3" from="4" to="3" length="1000.0" capacity="2000.0" freespeed="13.88" permlanes="1.0" modes="car" />
+        <link id="3-2" from="3" to="2" length="1000.0" capacity="2000.0" freespeed="22.22" permlanes="1.0" modes="car" />
+        <link id="2-1" from="2" to="1" length="1000.0" capacity="2000.0" freespeed="13.88" permlanes="1.0" modes="car" />
+    </links>
+</network>
