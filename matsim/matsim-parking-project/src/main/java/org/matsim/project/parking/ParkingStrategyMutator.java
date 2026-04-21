@@ -70,7 +70,6 @@ public class ParkingStrategyMutator implements IterationEndsListener {
                     person.getAttributes().putAttribute("minAvailableSpaces", bestMin);
                     person.getAttributes().putAttribute("latestDepartureTime", bestDep);
                 }
-                // 20% šance na mutaci - agent zkusí prozkoumat nové možnosti
                 else {
                     // Mutujeme Z NEJLEPŠÍ ZNÁMÉ STRATEGIE
                     if (isInNegativeScore || random.nextBoolean()) {
